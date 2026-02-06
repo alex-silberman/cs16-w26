@@ -32,7 +32,7 @@ string cleanString(string s)
 {
     string result = "";
 
-    for (int i = 0; i < s.length(); i++)
+    for (unsigned int i = 0; i < s.length(); i++)
     {
         if (s[i] >= 'A' && s[i] <= 'Z')
             result += (s[i] - 'A' + 'a');
@@ -51,7 +51,7 @@ bool areAnagrams(string a, string b) // Determine if the cleaned strings are ana
     int count1[26] = {0};
     int count2[26] = {0};
 
-    for (size_t i = 0; i < a.length(); i++)
+    for (unsigned int i = 0; i < a.length(); i++)
     {
         count1[a[i] - 'a']++;
         count2[b[i] - 'a']++;
